@@ -6,5 +6,5 @@ Team Members:
 - Peter Anderson
 - Guy Werner gwerner.byu@gmail.com
 - Kent Barker
-- Cameron Lasky
+- Cameron Lasky celasky@live.com
 - Ryan Baxter endersgame999@gmail.com
