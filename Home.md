@@ -1,4 +1,4 @@
-##Welcome to the Schejewel wiki!
+##Welcome to the Schejewel wiki! Please put your contact info next to your name.
 
 Team Members:
 - Russell Smith
