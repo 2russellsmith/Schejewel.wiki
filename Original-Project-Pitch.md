@@ -12,3 +12,5 @@ This project will need people with server and back end skills to people who are 
 - Kent Barker
 - Cameron Lasky
 - Ryan Baxter endersgame999@gmail.com
+
+Time survey at http://whenisgood.net/x5w2ygc Fill in all times you could be available. For example I filled most of Saturday, though I hope we don't need to meet then.
