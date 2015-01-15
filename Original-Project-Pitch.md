@@ -7,7 +7,7 @@ This project will need people with server and back end skills to people who are 
 ##People Interested:
 - Russell Smith
 - Trent Jones
-- Peter Anderson
+- ~~Peter Anderson~~
 - Guy Werner gwerner.byu@gmail.com
 - Kent Barker
 - Cameron Lasky
