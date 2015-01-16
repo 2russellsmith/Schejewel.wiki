@@ -1,5 +1,5 @@
 ##Required
- - I've messed around with the repository, sorry if I've messed anything up
+ - I've(Kent) messed around with the repository, sorry if I've messed anything up
 
 ##Stage2
 
