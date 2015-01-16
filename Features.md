@@ -18,3 +18,4 @@
  - detect/warn when a resource is over-booked
  - parse the cruise ship yearly pdf schedule page ;)
  - how much/how often are we going to charge them for our product? ;)
+ - send reports of tours to cruiseline
