@@ -1,5 +1,5 @@
 ##Required
--
+ - set up a git repository for the code, or provide a link if we already have one?
 
 ##Stage2
 
