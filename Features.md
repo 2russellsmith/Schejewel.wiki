@@ -12,5 +12,9 @@
  - create tour from resources
  - add/create resources
  - track when resources are in use/available
- - login page
+ - log-in page
  - generate reports/print reports
+ - whether tickets sold have been "settled" or not
+ - detect/warn when a resource is over-booked
+ - parse the cruise ship yearly pdf schedule page ;)
+ - how much/how often are we going to charge them for our product? ;)
