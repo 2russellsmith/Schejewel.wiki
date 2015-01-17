@@ -1,5 +1,6 @@
 ##Required
  - I've(Kent) messed around with the repository, sorry if I've messed anything up
+ - I'm getting an auth fail when I try to commit to the repository, and tutorials I've looked up show setting up an ssh key.  I don't think I have the permissions to do that.  Something to talk about during our next meeting?
 
 ##Stage2
 
