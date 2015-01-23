@@ -1,1 +1,1 @@
-https://github.com/2russellsmith/Schejewel/blob/master/SchejewelOrgChart.jpg
+![](https://github.com/2russellsmith/Schejewel/blob/master/SchejewelOrgChart.jpg)
