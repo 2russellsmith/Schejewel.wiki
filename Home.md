@@ -4,4 +4,4 @@
 
 [Team Deliverable #3: Requirements Page](https://github.com/2russellsmith/Schejewel/wiki/Feature-List-Trello-Page)
 
-[Team Deliverable #4: ](https://github.com/2russellsmith/Schejewel/wiki/Feature-List-Trello-Page)
+[Team Deliverable #4: Pert & Gantt Charts](https://github.com/2russellsmith/Schejewel/wiki/Feature-List-Trello-Page)
