@@ -8,7 +8,15 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 
 
 ----------------------------
-URL "/events"
-TYPE "get"
-JSON [{title: "Event 1", time: "1/1/2016 3:00:00", groupId: 2342342}, {title: "Event 2", time: "1/1/2016 5:00:00", groupId: 2342342}]
----------------------
+* URL: "/events"
+* TYPE: "get"
+* JSON: `[{title: "Event 1", time: "1/1/2016 3:00:00", groupId: 2342342}, {title: "Event 2", time: "1/1/2016 5:00:00", groupId: 2342342}]`
+
+----------------------------
+
+----------------------------
+* URL: "/resources"
+* TYPE: "get"
+* JSON: `[{title: "Bus 1", events: [<array of upcoming events>], id: 2342342}, {title: "Bus 2", events: [<array of upcoming events>], id: 234sd342}]`
+
+----------------------------
