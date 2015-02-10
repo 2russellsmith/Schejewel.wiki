@@ -20,3 +20,26 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * JSON: `[{title: "Bus 1", events: [<array of upcoming events>], id: 2342342}, {title: "Bus 2", events: [<array of upcoming events>], id: 234sd342}]`
 
 ----------------------------
+
+Login
+Request: POST
+Url: api/login
+JSON: {username, password}
+
+Create User
+Request: POST
+Url: api/user
+JSON: {user}
+
+Get User
+Request: GET
+Url: api/user/userid
+
+Update User
+Request: PUT
+Url: api/user
+JSON: {user}
+
+Delete User
+Request: DELETE
+Url: api/user/userid
