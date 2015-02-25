@@ -26,7 +26,7 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * TYPE: "post"
 * To Server JSON: {owner: "Bob Smith", timeArrive: <SinceEpochToDate>, timeLeave: <SinceEpochToDate>, type: "Boat Plane Crab Overnight Tour", resources: {<object with all the needed resources and their start and end times>}}
 * JSON Response: {response: (true/false)}
-*Description: Add a tour.
+* Description: Add a tour.
 
 ----------------------------
 
@@ -36,7 +36,7 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * TYPE: "post"
 * To Server JSON: {type: "Boat Plane Crab Overnight Tour"}
 * JSON Response: {response: (true/false)}
-*Description: Add a new type of tour.
+* Description: Add a new type of tour.
 
 ----------------------------
 
@@ -45,7 +45,7 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * URL: "/getTourConflicts" 
 * TYPE: "get"
 * JSON: `[{title: "Bus 1", events: [<array of upcoming events>], id: 2342342}, {title: "Bus 2", events: [<array of upcoming events>], id: 234sd342}]`
-*Description: This should return a list of paired tours 
+* Description: This should return a list of paired tours 
 
 ----------------------------
 
@@ -53,7 +53,7 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * URL: "/getCruiseConflicts"
 * TYPE: "get"
 * JSON: `[{title: "Bus 1", events: [<array of upcoming events>], id: 2342342}, {title: "Bus 2", events: [<array of upcoming events>], id: 234sd342}]`
-*Description: This should return a list of tours that are no longer valid because of cruise changes
+* Description: This should return a list of tours that are no longer valid because of cruise changes
 
 ----------------------------
 
@@ -62,7 +62,7 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * TYPE: "get"
 * To Server JSON: {time: SinceEpochToDate}
 * JSON Response: `[{title: "Boat and Crab Tour", resources: {<object with all the needed resources and their start and end times>}, id: 2342342}, {title: "Boat Tour", resources: {<object with all the needed resources and their start and end times>}, id: 234sd342}]`
-*Description: Client sends a specific day to the server. Return a list of tours that fit between existing tours for that day. 
+* Description: Client sends a specific day to the server. Return a list of tours that fit between existing tours for that day. 
 
 ----------------------------
 
@@ -70,7 +70,7 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * URL: "/getCruiseShipSchedules"
 * TYPE: "get"
 * JSON Response: `[{title: "Norwegian Dawn", timeArrive: <SinceEpochToDate>, timeLeave: <SinceEpochToDate>}, {title: "Norwegian Breakaway", timeArrive: <SinceEpochToDate>, timeLeave: <SinceEpochToDate>}]`
-*Description: Get all cruise ship information for the entire calendar year.
+* Description: Get all cruise ship information for the entire calendar year.
 
 ----------------------------
 
@@ -78,7 +78,7 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * URL: "/getMessages"
 * TYPE: "get"
 * JSON Response: `[{author: "Bob Smith", timeAdded: <SinceEpochToDate>, message: "Hey everyone! lol.", id: 234sd342}, {author: "John Grey", timeAdded: <SinceEpochToDate>, message: "Bob, this is for important messages.", id: 234sd343}]`
-*Description: Get all the messages added in the past week.
+* Description: Get all the messages added in the past week.
 
 ----------------------------
 
@@ -87,7 +87,7 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * TYPE: "post"
 * To Server JSON: {author: "Bob Smith", message: "Hey everyone! lol."}
 * JSON Response: {response: (true/false)}
-*Description: Add a message.
+* Description: Add a message.
 
 ----------------------------
 
