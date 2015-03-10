@@ -8,21 +8,21 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 
 
 ----------------------------
-* URL: "/events"
+* URL: "/tours"
 * TYPE: "get"
 * JSON: `[{title: "Event 1", time: "1/1/2016 3:00:00", groupId: 2342342}, {title: "Event 2", time: "1/1/2016 5:00:00", groupId: 2342342}]`
-
+* RETURNS: All tours for company return status on tour 
 ----------------------------
 
 ----------------------------
-* URL: "/resources"
+* URL: "/resources/{date}"
 * TYPE: "get"
 * JSON: `[{title: "Bus 1", events: [<array of upcoming events>], id: 2342342}, {title: "Bus 2", events: [<array of upcoming events>], id: 234sd342}]`
-
+* RETURNS: All resources associated with your tours, and all resources you own return status on resource.
 ----------------------------
 
 ----------------------------
-* URL: "/addTour" (if you prefer a different style than camel case just change it)
+* URL: "/tour"
 * TYPE: "post"
 * To Server JSON: {owner: "Bob Smith", timeArrive: <SinceEpochToDate>, timeLeave: <SinceEpochToDate>, type: "Boat Plane Crab Overnight Tour", resources: {<object with all the needed resources and their start and end times>}}
 * JSON Response: {response: (true/false)}
@@ -40,23 +40,6 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 
 ----------------------------
 
-
-----------------------------
-* URL: "/getTourConflicts" 
-* TYPE: "get"
-* JSON: `[{title: "Bus 1", events: [<array of upcoming events>], id: 2342342}, {title: "Bus 2", events: [<array of upcoming events>], id: 234sd342}]`
-* Description: This should return a list of paired tours 
-
-----------------------------
-
-----------------------------
-* URL: "/getCruiseConflicts"
-* TYPE: "get"
-* JSON: `[{title: "Bus 1", events: [<array of upcoming events>], id: 2342342}, {title: "Bus 2", events: [<array of upcoming events>], id: 234sd342}]`
-* Description: This should return a list of tours that are no longer valid because of cruise changes
-
-----------------------------
-
 ----------------------------
 * URL: "/getAvailableTourTimes"
 * TYPE: "get"
@@ -64,15 +47,9 @@ JSON: {Tour:Boating Tour, Starttime:5:00pm}
 * JSON Response: `[{title: "Boat and Crab Tour", resources: {<object with all the needed resources and their start and end times>}, id: 2342342}, {title: "Boat Tour", resources: {<object with all the needed resources and their start and end times>}, id: 234sd342}]`
 * Description: Client sends a specific day to the server. Return a list of tours that fit between existing tours for that day. 
 
+* Give us a cruise ship and date and we give back possible times
 ----------------------------
 
-----------------------------
-* URL: "/getCruiseShipSchedules"
-* TYPE: "get"
-* JSON Response: `[{title: "Norwegian Dawn", timeArrive: <SinceEpochToDate>, timeLeave: <SinceEpochToDate>}, {title: "Norwegian Breakaway", timeArrive: <SinceEpochToDate>, timeLeave: <SinceEpochToDate>}]`
-* Description: Get all cruise ship information for the entire calendar year.
-
-----------------------------
 
 ----------------------------
 * URL: "/getMessages"
