@@ -1,24 +1,15 @@
-Use this page to start creating an API of what end points the front end needs.
-
-EX:
-URL "/tours/dailypage"
-JSON: {Tour:Boating Tour, Starttime:5:00pm}
-
-
-
-
 ----------------------------
+* DESCRIPTION: Gets all tours for the current users company. 
 * URL: "/tours"
 * TYPE: "get"
-* JSON: `[{title: "Event 1", time: "1/1/2016 3:00:00", groupId: 2342342}, {title: "Event 2", time: "1/1/2016 5:00:00", groupId: 2342342}]`
-* RETURNS: All tours for company return status on tour 
+* RESPONSE: {}
 ----------------------------
 
 ----------------------------
+* DESCRIPTION: Gets all resources owned by the current user and all resources used by current user's tours on the given date.
 * URL: "/resources/{date}"
 * TYPE: "get"
-* JSON: `[{title: "Bus 1", events: [<array of upcoming events>], id: 2342342}, {title: "Bus 2", events: [<array of upcoming events>], id: 234sd342}]`
-* RETURNS: All resources associated with your tours, and all resources you own return status on resource.
+* RESPONSE: {}
 ----------------------------
 
 ----------------------------
