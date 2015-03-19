@@ -6,24 +6,24 @@ On this page is a list of requirements that we have gone over with a few of our 
 
 This is what our program should be able to do:
 
--Log you in and out securely
+1. Log you in and out securely
 
--Add read only accounts to your account
+2. Add read only accounts to your account
 
--Easily create customized tour schedules
+3. Easily create customized tour schedules
 
--Have those tour schedules checked for conflicts
+4. Have those tour schedules checked for conflicts
 
--Report those conflicts with suggestions on how to fix them
+5. Report those conflicts with suggestions on how to fix them
 
--Generate customized reports on tour's schedules, numbers, and costs
+6. Generate customized reports on tour's schedules, numbers, and costs
 
--Communicate with other companies to coordinate sharing resources
+7. Communicate with other companies to coordinate sharing resources
 
--Automatically update changes in cruise line
+8. Automatically update changes in cruise line
 
--Report changes instantly in your schedule to corresponding cruise lines
+9. Report changes instantly in your schedule to corresponding cruise lines
 
--Be able to add employees shifts to the schedules based on tours
+10. Be able to add employees shifts to the schedules based on tours
 
--Individual reports for employees based on their duties
+11. Individual reports for employees based on their duties
