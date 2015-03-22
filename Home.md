@@ -7,3 +7,5 @@
 [Team Deliverable #4: Pert & Gantt Charts](https://github.com/2russellsmith/Schejewel/wiki/Team-Deliverable-%234:-Pert-&-Gantt-Charts)
 
 [Team Deliverable #5: Design Document](https://github.com/2russellsmith/Schejewel/wiki/Team-Deliverable-%235:-Design-Document)
+
+[Team Deliverable #6: Test Plan and Specification](https://github.com/2russellsmith/Schejewel/wiki/Team-Deliverable-%235:-Test Plan and Specification)
