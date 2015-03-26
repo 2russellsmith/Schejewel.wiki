@@ -9,3 +9,6 @@
 [Team Deliverable #5: Design Document](https://github.com/2russellsmith/Schejewel/wiki/Team-Deliverable-%235:-Design-Document)
 
 [Team Deliverable #6: Test Plan and Specification](https://github.com/2russellsmith/Schejewel/blob/master/TestSpec.docx?raw=true)
+
+[Team Deliverable #7: Code Review]
+(https://github.com/2russellsmith/Schejewel/wiki/Team-Deliverable-%237:-Code-Review)
