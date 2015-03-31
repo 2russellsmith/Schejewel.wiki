@@ -115,12 +115,40 @@
 * DESCRIPTION: User login. 
 * URL: "api/login"
 * TYPE: "post"
-* RESPONSE: X-AUTH-TOKEN header
 * REQUEST BODY: 
 ```json
 {
-	"username":"cameron@gmail.com",
-	"password":"1234",
+    "username":"test@gmail.com",
+    "password":"8901",
     "companyId": 1
+}
+```
+* RESPONSE: X-AUTH-TOKEN in response header.
+
+* DESCRIPTION: Creates an user. 
+* URL: "api/user"
+* TYPE: "post"
+* REQUEST BODY: 
+```json
+{
+    "username":"test@gmail.com",
+    "password":"8901",
+    "companyId": 1
+}
+```
+* RESPONSE:
+```json
+{
+    "id": 45,
+    "companyId": 1,
+    "expires": 0,
+    "username": "test@gmail.com",
+    "password": "$2a$10$IvFAOSRK8dT23QTeea4C6OWJFMAIYFYTUQi323ueyY1gz5/2GI3hO",
+    "authorities": [
+        {
+            "user": null,
+            "authority": "user"
+        }
+    ]
 }
 ```
