@@ -83,7 +83,37 @@
 ]
 ```
 * DESCRIPTION: Gets all resources for the current users company. 
-* URL: "api/portages"
+* URL: "api/resources"
+* TYPE: "get"
+* RESPONSE: 
+```json
+[
+    {
+        "id": 1,
+        "name": "Miss Patricia",
+        "startTime": "09:30:00",
+        "startDate": "2015-05-01",
+        "capacity": 44,
+        "ownerId": 1,
+        "tourId": 3,
+        "duration": 90,
+        "statusId": 1
+    },
+    {
+        "id": 1,
+        "name": "Miss Patricia",
+        "startTime": "11:30:00",
+        "startDate": "2015-05-01",
+        "capacity": 44,
+        "ownerId": 1,
+        "tourId": 4,
+        "duration": 90,
+        "statusId": 1
+    }
+]
+```
+* DESCRIPTION: Gets resources for the current users company on a specific day. 
+* URL: "api/resources/2015-05-01"
 * TYPE: "get"
 * RESPONSE: 
 ```json
