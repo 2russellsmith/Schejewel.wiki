@@ -48,10 +48,39 @@
 ]
 ```
 ----------------------------
-
-----------------------------
-* DESCRIPTION: Gets all resources owned by the current user and all resources used by current user's tours on the given date.
-* URL: "/resources/{date}"
+* DESCRIPTION: Gets all portages. 
+* URL: "api/portages"
 * TYPE: "get"
-* RESPONSE: {}
-----------------------------
+* RESPONSE: 
+```json
+[
+    {
+        "id": 534,
+        "cruiseShipId": 29,
+        "passengerCount": 2000,
+        "dock": 3,
+        "name": "Solstice",
+        "arrivalDate": "2015-05-03",
+        "arrivalTime": "07:00:00",
+        "departureDate": "2015-05-03",
+        "departureTime": "16:00:00",
+        "allAboard": "15:30:00",
+        "voyage": "",
+        "location": "Ketchikan"
+    },
+    {
+        "id": 535,
+        "cruiseShipId": 29,
+        "passengerCount": 2000,
+        "dock": 3,
+        "name": "Solstice",
+        "arrivalDate": "2015-05-10",
+        "arrivalTime": "07:00:00",
+        "departureDate": "2015-05-10",
+        "departureTime": "16:00:00",
+        "allAboard": "15:30:00",
+        "voyage": "",
+        "location": "Ketchikan"
+    }
+]
+```
