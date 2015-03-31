@@ -112,3 +112,15 @@
     }
 ]
 ```
+* DESCRIPTION: User login. 
+* URL: "api/login"
+* TYPE: "post"
+* RESPONSE: X-AUTH-TOKEN header
+* REQUEST BODY: 
+```json
+{
+	"username":"cameron@gmail.com",
+	"password":"1234",
+    "companyId": 1
+}
+```
