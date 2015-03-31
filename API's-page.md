@@ -2,7 +2,9 @@
 * DESCRIPTION: Gets all tours for the current users company. 
 * URL: "api/tours"
 * TYPE: "GET"
-* RESPONSE: [
+* RESPONSE: 
+```json
+[
 	{
 		"id": 121,
 		"ownerId": 1,
@@ -44,6 +46,7 @@
 		]
 	}
 ]
+```
 ----------------------------
 
 ----------------------------
