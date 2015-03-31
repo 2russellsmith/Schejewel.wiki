@@ -1,7 +1,7 @@
 ----------------------------
 * DESCRIPTION: Gets all tours for the current users company. 
 * URL: "api/tours"
-* TYPE: "GET"
+* TYPE: "get"
 * RESPONSE: 
 ```json
 [
