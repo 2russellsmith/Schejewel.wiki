@@ -1,4 +1,3 @@
-----------------------------
 * DESCRIPTION: Gets all tours for the current users company. 
 * URL: "api/tours"
 * TYPE: "get"
@@ -47,7 +46,6 @@
 	}
 ]
 ```
-----------------------------
 * DESCRIPTION: Gets all portages. 
 * URL: "api/portages"
 * TYPE: "get"
@@ -81,6 +79,36 @@
         "allAboard": "15:30:00",
         "voyage": "",
         "location": "Ketchikan"
+    }
+]
+```
+* DESCRIPTION: Gets all resources for the current users company. 
+* URL: "api/portages"
+* TYPE: "get"
+* RESPONSE: 
+```json
+[
+    {
+        "id": 1,
+        "name": "Miss Patricia",
+        "startTime": "09:30:00",
+        "startDate": "2015-05-01",
+        "capacity": 44,
+        "ownerId": 1,
+        "tourId": 3,
+        "duration": 90,
+        "statusId": 1
+    },
+    {
+        "id": 1,
+        "name": "Miss Patricia",
+        "startTime": "11:30:00",
+        "startDate": "2015-05-01",
+        "capacity": 44,
+        "ownerId": 1,
+        "tourId": 4,
+        "duration": 90,
+        "statusId": 1
     }
 ]
 ```
